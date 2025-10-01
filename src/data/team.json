@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Sarah Green",
+    "role": "Founder & CEO",
+    "bio": "Plant enthusiast with 15+ years of experience in sustainable horticulture.",
+    "image": "/src/assets/team-sarah.jpg",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#",
+      "instagram": "#"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Dr. James Leaf",
+    "role": "Head of Plant Science",
+    "bio": "PhD in Botany, specializing in medicinal plants and organic farming.",
+    "image": "/src/assets/team-james.jpg",
+    "social": {
+      "linkedin": "#",
+      "twitter": "#"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Emily Woods",
+    "role": "Care Specialist",
+    "bio": "Expert in indoor plant care and sustainable gardening practices.",
+    "image": "/src/assets/team-emily.jpg",
+    "social": {
+      "instagram": "#",
+      "twitter": "#"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Maya Bloom",
+    "role": "Customer Experience Lead",
+    "bio": "Passionate about connecting people with the perfect plants for their spaces.",
+    "image": "/src/assets/team-maya.jpg",
+    "social": {
+      "linkedin": "#",
+      "instagram": "#"
+    }
+  }
+]

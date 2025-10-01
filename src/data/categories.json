@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Medicinal Plants",
+    "slug": "medicinal-plants",
+    "description": "Plants with healing and therapeutic properties",
+    "image": "/src/assets/category-medicinal.jpg",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Mini Indoor Plants",
+    "slug": "mini-indoor-plants",
+    "description": "Perfect for small spaces and desktops",
+    "image": "/src/assets/category-mini.jpg",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Decorative Pots",
+    "slug": "decorative-pots",
+    "description": "Stylish containers for your plants",
+    "image": "/src/assets/category-pots.jpg",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Fertilizers & Pesticides",
+    "slug": "fertilizers-pesticides",
+    "description": "Organic plant nutrition and protection",
+    "image": "/src/assets/category-fertilizers.jpg",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Positive Vibe Plants",
+    "slug": "positive-vibe-plants",
+    "description": "Plants that bring good energy and positivity",
+    "image": "/src/assets/category-positive.jpg",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "Natural Care Products",
+    "slug": "natural-care-products",
+    "description": "Eco-friendly plant care essentials",
+    "image": "/src/assets/category-care.jpg",
+    "featured": false
+  }
+]

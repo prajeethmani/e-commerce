@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "10 Easy Indoor Plants for Beginners",
+    "slug": "easy-indoor-plants-beginners",
+    "excerpt": "Starting your plant journey? Here are 10 foolproof plants that thrive indoors.",
+    "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...",
+    "author": "Sarah Green",
+    "authorImage": "/src/assets/author-sarah.jpg",
+    "date": "2025-09-15",
+    "category": "Beginner Tips",
+    "image": "/src/assets/blog-beginner-plants.jpg",
+    "readTime": "5 min",
+    "tags": ["beginners", "indoor plants", "care tips"]
+  },
+  {
+    "id": 2,
+    "title": "The Benefits of Medicinal Plants at Home",
+    "slug": "benefits-medicinal-plants",
+    "excerpt": "Discover how medicinal plants can improve your health and wellbeing.",
+    "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit...",
+    "author": "Dr. James Leaf",
+    "authorImage": "/src/assets/author-james.jpg",
+    "date": "2025-09-10",
+    "category": "Health",
+    "image": "/src/assets/blog-medicinal.jpg",
+    "readTime": "8 min",
+    "tags": ["medicinal", "health", "wellness"]
+  },
+  {
+    "id": 3,
+    "title": "Seasonal Plant Care Guide",
+    "slug": "seasonal-plant-care-guide",
+    "excerpt": "Learn how to adjust your plant care routine through the seasons.",
+    "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit...",
+    "author": "Emily Woods",
+    "authorImage": "/src/assets/author-emily.jpg",
+    "date": "2025-09-05",
+    "category": "Care Tips",
+    "image": "/src/assets/blog-seasonal.jpg",
+    "readTime": "6 min",
+    "tags": ["seasonal", "care", "maintenance"]
+  },
+  {
+    "id": 4,
+    "title": "Creating a Positive Space with Plants",
+    "slug": "positive-space-plants",
+    "excerpt": "How to use plants to enhance energy and mood in your home.",
+    "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit...",
+    "author": "Maya Bloom",
+    "authorImage": "/src/assets/author-maya.jpg",
+    "date": "2025-08-28",
+    "category": "Lifestyle",
+    "image": "/src/assets/blog-positive-vibe.jpg",
+    "readTime": "7 min",
+    "tags": ["positive energy", "feng shui", "lifestyle"]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+1234567890",
+    "role": "customer",
+    "registered": "2025-08-15",
+    "status": "active",
+    "totalOrders": 5,
+    "totalSpent": 450.00
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "phone": "+1234567891",
+    "role": "customer",
+    "registered": "2025-07-20",
+    "status": "active",
+    "totalOrders": 3,
+    "totalSpent": 280.00
+  },
+  {
+    "id": 3,
+    "name": "Bob Wilson",
+    "email": "bob@example.com",
+    "phone": "+1234567892",
+    "role": "customer",
+    "registered": "2025-09-01",
+    "status": "active",
+    "totalOrders": 1,
+    "totalSpent": 44.98
+  },
+  {
+    "id": 4,
+    "name": "Admin User",
+    "email": "admin@leafycorner.com",
+    "phone": "+1234567893",
+    "role": "admin",
+    "registered": "2025-01-01",
+    "status": "active",
+    "totalOrders": 0,
+    "totalSpent": 0
+  }
+]

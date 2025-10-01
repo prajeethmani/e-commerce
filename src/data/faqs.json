@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "category": "Orders",
+    "question": "How do I track my order?",
+    "answer": "Once your order ships, you'll receive a tracking number via email. You can also view order status in your account dashboard."
+  },
+  {
+    "id": 2,
+    "category": "Orders",
+    "question": "Can I modify my order after placing it?",
+    "answer": "You can modify your order within 2 hours of placing it. Please contact our support team immediately for assistance."
+  },
+  {
+    "id": 3,
+    "category": "Shipping",
+    "question": "What are your shipping options?",
+    "answer": "We offer standard (5-7 days), express (2-3 days), and overnight shipping. All plants are carefully packaged to ensure safe delivery."
+  },
+  {
+    "id": 4,
+    "category": "Shipping",
+    "question": "Do you ship internationally?",
+    "answer": "Currently, we ship within the United States and Canada. International shipping is coming soon!"
+  },
+  {
+    "id": 5,
+    "category": "Returns",
+    "question": "What is your return policy?",
+    "answer": "We offer a 30-day satisfaction guarantee. If you're not happy with your plant, contact us for a return or replacement."
+  },
+  {
+    "id": 6,
+    "category": "Plant Care",
+    "question": "Do you provide care instructions?",
+    "answer": "Yes! Each plant comes with a detailed care card, and you can find extensive care guides on our blog."
+  },
+  {
+    "id": 7,
+    "category": "Plant Care",
+    "question": "What if my plant arrives damaged?",
+    "answer": "Please contact us within 48 hours with photos. We'll send a replacement or issue a full refund immediately."
+  },
+  {
+    "id": 8,
+    "category": "Account",
+    "question": "Do I need an account to order?",
+    "answer": "No, you can checkout as a guest. However, creating an account lets you track orders and save your wishlist."
+  }
+]

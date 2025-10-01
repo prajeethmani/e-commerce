@@ -1,11 +1,12 @@
-import { useNavigate } from "react-router-dom";
-import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
 import CategoryCard from "@/components/CategoryCard";
+import Footer from "@/components/Footer";
+import Hero from "@/components/Hero";
+import Navbar from "@/components/Navbar";
 import ProductCard from "@/components/ProductCard";
-import { Leaf, Flower, Droplets, Package } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import productsData from "@/data/products.json";
+import { Droplets, Flower, Leaf, Package } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const Index = () => {
   const navigate = useNavigate();
@@ -146,51 +147,7 @@ const Index = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-card border-t border-border py-12">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-4 gap-8">
-            <div>
-              <div className="flex items-center gap-2 mb-4">
-                <Leaf className="h-6 w-6 text-primary" />
-                <span className="text-xl font-bold">GreenLife</span>
-              </div>
-              <p className="text-muted-foreground text-sm">
-                Bringing nature into your home, one plant at a time.
-              </p>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4">Shop</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#plants" className="hover:text-primary transition-colors">Plants</a></li>
-                <li><a href="#pots" className="hover:text-primary transition-colors">Pots</a></li>
-                <li><a href="#care" className="hover:text-primary transition-colors">Care Products</a></li>
-              </ul>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4">Support</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-primary transition-colors">FAQ</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Shipping</a></li>
-                <li><a href="#" className="hover:text-primary transition-colors">Returns</a></li>
-              </ul>
-            </div>
-
-            <div>
-              <h4 className="font-semibold mb-4">Contact</h4>
-              <ul className="space-y-2 text-sm text-muted-foreground">
-                <li>Email: hello@greenlife.com</li>
-                <li>Phone: (555) 123-4567</li>
-              </ul>
-            </div>
-          </div>
-
-          <div className="border-t border-border mt-8 pt-8 text-center text-sm text-muted-foreground">
-            <p>© 2025 GreenLife. All rights reserved.</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 };

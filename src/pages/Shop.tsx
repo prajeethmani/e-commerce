@@ -1,11 +1,12 @@
-import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import ProductCard from "@/components/ProductCard";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Search, SlidersHorizontal } from "lucide-react";
 import productsData from "@/data/products.json";
+import { Search, SlidersHorizontal } from "lucide-react";
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 
 const Shop = () => {
   const navigate = useNavigate();
@@ -142,6 +143,8 @@ const Shop = () => {
           )}
         </div>
       </section>
+      
+      <Footer />
     </div>
   );
 };

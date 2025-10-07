@@ -1,19 +1,15 @@
+import { useNavigate } from "react-router-dom";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import CategoryCard from "@/components/CategoryCard";
 import ProductCard from "@/components/ProductCard";
 import { Leaf, Flower, Droplets, Package } from "lucide-react";
 import { Button } from "@/components/ui/button";
-
-// Import product images
-import succulentImg from "@/assets/product-succulent.jpg";
-import monsteraImg from "@/assets/product-monstera.jpg";
-import snakePlantImg from "@/assets/product-snake-plant.jpg";
-import potsImg from "@/assets/product-pots.jpg";
-import careImg from "@/assets/product-care.jpg";
-import bambooImg from "@/assets/product-bamboo.jpg";
+import productsData from "@/data/products.json";
 
 const Index = () => {
+  const navigate = useNavigate();
+  
   const categories = [
     {
       title: "Indoor Plants",
@@ -41,44 +37,7 @@ const Index = () => {
     },
   ];
 
-  const products = [
-    {
-      name: "Elegant Succulent",
-      price: 24.99,
-      image: succulentImg,
-      category: "Mini Plant",
-    },
-    {
-      name: "Monstera Deliciosa",
-      price: 49.99,
-      image: monsteraImg,
-      category: "Indoor Plant",
-    },
-    {
-      name: "Snake Plant",
-      price: 34.99,
-      image: snakePlantImg,
-      category: "Air Purifier",
-    },
-    {
-      name: "Modern Plant Pots",
-      price: 19.99,
-      image: potsImg,
-      category: "Accessories",
-    },
-    {
-      name: "Plant Care Set",
-      price: 29.99,
-      image: careImg,
-      category: "Care Products",
-    },
-    {
-      name: "Lucky Bamboo",
-      price: 27.99,
-      image: bambooImg,
-      category: "Positive Energy",
-    },
-  ];
+  const featuredProducts = productsData.slice(0, 6);
 
   return (
     <div className="min-h-screen bg-background">
@@ -124,18 +83,25 @@ const Index = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {products.map((product, index) => (
+            {featuredProducts.map((product, index) => (
               <div
-                key={product.name}
+                key={product.id}
+                className="cursor-pointer"
+                onClick={() => navigate(`/product/${product.id}`)}
                 style={{ animationDelay: `${index * 100}ms` }}
               >
-                <ProductCard {...product} />
+                <ProductCard
+                  name={product.name}
+                  price={product.price}
+                  image={product.image}
+                  category={product.category}
+                />
               </div>
             ))}
           </div>
 
           <div className="text-center mt-12">
-            <Button variant="hero" size="lg">
+            <Button variant="hero" size="lg" onClick={() => navigate("/shop")}>
               View All Products
             </Button>
           </div>

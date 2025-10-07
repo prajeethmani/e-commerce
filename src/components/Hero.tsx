@@ -1,8 +1,11 @@
+import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Sparkles } from "lucide-react";
 import heroImage from "@/assets/hero-plants.jpg";
 
 const Hero = () => {
+  const navigate = useNavigate();
+  
   return (
     <section id="home" className="relative min-h-[600px] md:min-h-[700px] flex items-center overflow-hidden">
       {/* Background Image with Overlay */}
@@ -34,11 +37,11 @@ const Hero = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <Button variant="hero" size="xl" className="group">
+            <Button variant="hero" size="xl" className="group" onClick={() => navigate("/shop")}>
               Shop Plants
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </Button>
-            <Button variant="outline" size="xl">
+            <Button variant="outline" size="xl" onClick={() => navigate("/shop")}>
               Learn More
             </Button>
           </div>

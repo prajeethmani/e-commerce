@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Elegant Succulent",
+    "price": 24.99,
+    "category": "Mini Plants",
+    "image": "/src/assets/product-succulent.jpg",
+    "description": "Beautiful low-maintenance succulent perfect for small spaces. Thrives with minimal care and adds a touch of green to any room.",
+    "features": ["Low water needs", "Pet-friendly", "Air purifying"],
+    "inStock": true,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "name": "Monstera Deliciosa",
+    "price": 49.99,
+    "category": "Indoor Plants",
+    "image": "/src/assets/product-monstera.jpg",
+    "description": "Stunning tropical plant with iconic split leaves. Creates a bold statement in any interior space.",
+    "features": ["Fast growing", "Air purifying", "Tropical aesthetic"],
+    "inStock": true,
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "name": "Snake Plant",
+    "price": 34.99,
+    "category": "Medicinal Plants",
+    "image": "/src/assets/product-snake-plant.jpg",
+    "description": "Hardy air-purifying plant that thrives on neglect. Perfect for beginners and busy plant parents.",
+    "features": ["Air purifying", "Low maintenance", "Drought tolerant"],
+    "inStock": true,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Modern Plant Pots",
+    "price": 19.99,
+    "category": "Decorative Pots",
+    "image": "/src/assets/product-pots.jpg",
+    "description": "Stylish ceramic pots with drainage holes. Available in multiple sizes to fit any plant.",
+    "features": ["Drainage holes", "Ceramic material", "Modern design"],
+    "inStock": true,
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "name": "Plant Care Set",
+    "price": 29.99,
+    "category": "Natural Care Products",
+    "image": "/src/assets/product-care.jpg",
+    "description": "Complete natural care kit including organic fertilizer, pruning tools, and care guide.",
+    "features": ["100% organic", "Complete kit", "Care guide included"],
+    "inStock": true,
+    "rating": 4.9
+  },
+  {
+    "id": 6,
+    "name": "Lucky Bamboo",
+    "price": 27.99,
+    "category": "Positive Vibe Plants",
+    "image": "/src/assets/product-bamboo.jpg",
+    "description": "Traditional lucky bamboo that brings positive energy and prosperity to your space.",
+    "features": ["Easy care", "Good luck charm", "Grows in water"],
+    "inStock": true,
+    "rating": 4.4
+  },
+  {
+    "id": 7,
+    "name": "Peace Lily",
+    "price": 39.99,
+    "category": "Indoor Plants",
+    "image": "/src/assets/product-succulent.jpg",
+    "description": "Elegant flowering plant with glossy leaves. Excellent air purifier for indoor spaces.",
+    "features": ["Air purifying", "Low light tolerant", "Beautiful flowers"],
+    "inStock": true,
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "name": "Aloe Vera",
+    "price": 22.99,
+    "category": "Medicinal Plants",
+    "image": "/src/assets/product-monstera.jpg",
+    "description": "Healing succulent with numerous medicinal properties. Perfect for natural skincare.",
+    "features": ["Medicinal gel", "Easy care", "Drought tolerant"],
+    "inStock": true,
+    "rating": 4.8
+  }
+]

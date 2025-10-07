@@ -1,9 +1,11 @@
 import { ShoppingCart, User, Menu, Leaf } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
+import LoginDialog from "@/components/LoginDialog";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [cartCount, setCartCount] = useState(0);
 
   return (
     <nav className="sticky top-0 z-50 bg-card/95 backdrop-blur-sm border-b border-border shadow-sm">
@@ -36,15 +38,13 @@ const Navbar = () => {
 
           {/* Right Actions */}
           <div className="flex items-center gap-4">
-            <Button variant="ghost" size="icon" className="relative">
+            <Button variant="ghost" size="icon" className="relative" onClick={() => console.log('Cart clicked')}>
               <ShoppingCart className="h-5 w-5" />
               <span className="absolute -top-1 -right-1 bg-accent text-accent-foreground text-xs rounded-full h-5 w-5 flex items-center justify-center">
-                0
+                {cartCount}
               </span>
             </Button>
-            <Button variant="outline" size="icon">
-              <User className="h-5 w-5" />
-            </Button>
+            <LoginDialog />
             <Button
               variant="ghost"
               size="icon"
